@@ -1,0 +1,20 @@
+{
+  "name": "iterators",
+  "package": "iterators",
+  "version": "1.0.0",
+  "title": "مكتبة iterators — مكتبة iterators للغة APL للغة APL",
+  "description": "مكتبة iterators للغة APL. كلمات عربية للغة APL تلف حزمة iterators.",
+  "entry": "iterators_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "iterators"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "iterators"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-iterators"
+}
